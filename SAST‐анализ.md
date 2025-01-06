@@ -1,0 +1,2 @@
+workflows: [Semgrep CI](https://drive.google.com/file/d/1BTGf95gB4qxR69R5PI5LZ2Qs5hCLzh9n/view?usp=sharing)
+Лог деплоя: [Diligent Hoopoe](https://drive.google.com/file/d/1rfO8IE0mywBbn-A_1IMLZotqvsZzTYvD/view?usp=drive_link)
